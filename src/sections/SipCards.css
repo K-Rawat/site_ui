@@ -1,0 +1,23 @@
+.container{
+  /* max-width: 1200px; */
+  /* display: flex; */
+  /* display: flex; */
+  /* flex: 1; */
+  justify-content: space-around;
+  align-items: center;
+  /* max-width: ; */
+}
+
+.product-card{
+    /* margin: 4rem 0;
+  max-width: 1200px; */
+}
+.product-image{
+/* position: absolute; */
+/* aspect-ratio: 4/3; */
+}
+.product-title{
+/* position: relative; */
+/* top: 30%;
+left: 2em; */
+}

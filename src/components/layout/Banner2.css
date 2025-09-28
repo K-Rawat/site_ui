@@ -1,0 +1,169 @@
+.Banner2 {
+  padding: 4rem 0;
+  /* background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); */
+  position: relative;
+  overflow: hidden;
+
+}
+
+.Banner2::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  /* background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="25" cy="25" r="1" fill="%23000" opacity="0.05"/><circle cx="75" cy="75" r="1" fill="%23000" opacity="0.05"/><circle cx="50" cy="10" r="0.5" fill="%23000" opacity="0.03"/><circle cx="10" cy="50" r="0.5" fill="%23000" opacity="0.03"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>'); */
+  /* opacity: 0.3; */
+  pointer-events: none;
+}
+
+.Banner2-content {
+  /* display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem; */
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  align-items: center;
+  text-align: left;
+  position: relative;
+  background-image: url('../../assets/bannerImg/bannerImg2.png');
+  z-index: 2;
+  padding: 4rem;
+}
+
+.Banner2-text {
+  padding: 2rem 0;
+}
+
+.Banner2-title {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 1.5rem;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.Banner2-description {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  color: #c4c4c4;
+  margin-bottom: 2.5rem;
+  max-width: 500px;
+}
+
+.Banner2-actions {
+  display: flex;
+  justify-content: start;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.Banner2-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.Banner2-image-container {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+  aspect-ratio: 1;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+}
+
+.Banner2-main-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.Banner2-image-container:hover .Banner2-main-image {
+  transform: scale(1.05);
+}
+
+.Banner2-badge {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  background: linear-gradient(135deg, #4CAF50, #45a049);
+  border-radius: 25px;
+  padding: 0.5rem 1.25rem;
+  box-shadow: 0 4px 15px rgba(76, 175, 80, 0.3);
+}
+
+.badge-text {
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Mobile styles */
+@media (max-width: 768px) {
+  .Banner2 {
+    padding: 3rem 0;
+  }
+
+  .Banner2-content {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    text-align: center;
+  }
+
+  .Banner2-text {
+    padding: 0;
+  }
+
+  .Banner2-title {
+    font-size: 2.5rem;
+  }
+
+  .Banner2-description {
+    font-size: 1.1rem;
+    max-width: 100%;
+  }
+
+  .Banner2-actions {
+    justify-content: center;
+  }
+
+  .Banner2-image-container {
+    max-width: 300px;
+  }
+}
+
+@media (max-width: 480px) {
+  .Banner2 {
+    padding: 2rem 0;
+  }
+
+  .Banner2-title {
+    font-size: 2rem;
+  }
+
+  .Banner2-description {
+    font-size: 1rem;
+  }
+
+  .Banner2-actions {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .Banner2-actions .btn {
+    width: 100%;
+    max-width: 200px;
+  }
+
+  .Banner2-image-container {
+    max-width: 250px;
+  }
+}

@@ -1,0 +1,14 @@
+.App {
+  text-align: left;
+}
+
+/* Global styles for the app */
+.App * {
+  box-sizing: border-box;
+}
+
+.scrollerTitle{
+  text-align: center;
+  font-size:xx-large;
+  font-weight: bolder;
+}

@@ -1,0 +1,169 @@
+.banner {
+  padding: 4rem 0;
+  /* background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); */
+  position: relative;
+  overflow: hidden;
+
+}
+
+.banner::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  /* background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="25" cy="25" r="1" fill="%23000" opacity="0.05"/><circle cx="75" cy="75" r="1" fill="%23000" opacity="0.05"/><circle cx="50" cy="10" r="0.5" fill="%23000" opacity="0.03"/><circle cx="10" cy="50" r="0.5" fill="%23000" opacity="0.03"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>'); */
+  /* opacity: 0.3; */
+  pointer-events: none;
+}
+
+.banner-content {
+  /* display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem; */
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  align-items: center;
+  text-align: right;
+  position: relative;
+  background-image: url('../../assets/bannerImg/bannerImg1.png');
+  z-index: 2;
+  padding: 4rem;
+}
+
+.banner-text {
+  padding: 2rem 0;
+}
+
+.banner-title {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #000;
+  margin-bottom: 1.5rem;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.banner-description {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  color: #666;
+  margin-bottom: 2.5rem;
+  max-width: 500px;
+}
+
+.banner-actions {
+  display: flex;
+  justify-content: end;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.banner-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.banner-image-container {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+  aspect-ratio: 1;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+}
+
+.banner-main-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.banner-image-container:hover .banner-main-image {
+  transform: scale(1.05);
+}
+
+.banner-badge {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  background: linear-gradient(135deg, #4CAF50, #45a049);
+  border-radius: 25px;
+  padding: 0.5rem 1.25rem;
+  box-shadow: 0 4px 15px rgba(76, 175, 80, 0.3);
+}
+
+.badge-text {
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Mobile styles */
+@media (max-width: 768px) {
+  .banner {
+    padding: 3rem 0;
+  }
+
+  .banner-content {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    text-align: center;
+  }
+
+  .banner-text {
+    padding: 0;
+  }
+
+  .banner-title {
+    font-size: 2.5rem;
+  }
+
+  .banner-description {
+    font-size: 1.1rem;
+    max-width: 100%;
+  }
+
+  .banner-actions {
+    justify-content: center;
+  }
+
+  .banner-image-container {
+    max-width: 300px;
+  }
+}
+
+@media (max-width: 480px) {
+  .banner {
+    padding: 2rem 0;
+  }
+
+  .banner-title {
+    font-size: 2rem;
+  }
+
+  .banner-description {
+    font-size: 1rem;
+  }
+
+  .banner-actions {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .banner-actions .btn {
+    width: 100%;
+    max-width: 200px;
+  }
+
+  .banner-image-container {
+    max-width: 250px;
+  }
+}
