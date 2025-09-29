@@ -1,5 +1,5 @@
 .footer {
-  background-color: #000;
+  background-color: #5c6b60;
   color: #fff;
   padding: 3rem 0 1rem;
 }
@@ -134,7 +134,7 @@
 }
 
 .footer-copyright {
-  color: #666;
+  color: #bebebe;
   font-size: 0.85rem;
   margin: 0;
 }
@@ -145,7 +145,7 @@
 }
 
 .footer-legal a {
-  color: #666;
+  color: #bebebe;
   text-decoration: none;
   font-size: 0.85rem;
   transition: color 0.3s ease;

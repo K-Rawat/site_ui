@@ -120,7 +120,7 @@ const ProductCarousel = () => {
                   <div className="product-info">
                     <h3 className="product-name">{product.name}</h3>
                     <div className="product-rating">
-                      <div className="stars">
+                      {/* <div className="stars">
                         {[...Array(5)].map((_, i) => (
                           <span 
                             key={i} 
@@ -129,7 +129,7 @@ const ProductCarousel = () => {
                             ★
                           </span>
                         ))}
-                      </div>
+                      </div> */}
                       <span className="rating-text">({product.rating}) {product.reviewCount} reviews</span>
                     </div>
                     <div className="product-pricing">
